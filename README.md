@@ -1,7 +1,3 @@
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F7F7F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Bruno+%F0%9F%91%8B;Developer+in+progress;ADS+Student;Tech+Enthusiast" alt="Typing SVG" />
-</div>
 
 # Olá, eu sou o Bruno 👋
 
@@ -31,7 +27,7 @@ Estou construindo minha base em programação por meio de projetos práticos e d
 
 ## Projetos
 
-### [Lista de tarefas](COLE-AQUI-O-LINK-DO-REPOSITORIO)
+### [Lista de tarefas](https://github.com/bruno-salazar-dev/to-do-list)
 Meu primeiro projeto de lista de tarefas, feito para praticar os fundamentos de desenvolvimento web.
 `HTML` `CSS` `JavaScript`
 
