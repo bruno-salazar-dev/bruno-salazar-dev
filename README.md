@@ -3,89 +3,74 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F7F7F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Bruno+%F0%9F%91%8B;Developer+in+progress;ADS+Student;Tech+Enthusiast" alt="Typing SVG" />
 </div>
 
+# Olá, eu sou o Bruno 👋
+
+Estudante de **Análise e Desenvolvimento de Sistemas** em busca do primeiro **estágio em TI**, de preferência em desenvolvimento de software, web ou backend.
+
+📍 Guarulhos, São Paulo
+
 ---
 
 ## Sobre mim
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas**
-💻 Desenvolvedor em formação, com foco em **Full Stack**
-📚 Aprendendo através de projetos práticos
-
-Atualmente estudando **Python, HTML, CSS, JavaScript, Git e GitHub**.
+Estou construindo minha base em programação por meio de projetos práticos e documentando o que aprendo aqui no GitHub. Meu foco atual é Python e desenvolvimento web, além de conceitos de banco de dados.
 
 ---
 
-## Tech Stack
+## Em estudo
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" alt="tech stack icons" />
-</div>
+![Python](https://skillicons.dev/icons?i=python,html,css,js,git,github,postgres,c,vscode)
 
----
-
-## Formação
-
-**Análise e Desenvolvimento de Sistemas**
-Universidade Cruzeiro do Sul · `2026 - 2027`
-
----
-
-## Cursos
-
-- ☁️ **Microsoft Azure Fundamentals — AZ-900**
-
----
-
-## Experiência
-
-**Jovem Aprendiz — Auxiliar de RH · Bauducco**
-`05/2025 — atualmente`
-
-Experiência com rotinas administrativas, Excel, Word, PowerPoint, organização de informações, apresentações e comunicação com equipes.
+- **Linguagens:** Python, JavaScript, C (exercícios)
+- **Web:** HTML e CSS
+- **Banco de dados:** PostgreSQL (conceitos)
+- **Ferramentas:** Git, GitHub, VS Code
+- **Escritório:** Excel, Word e PowerPoint (intermediário)
 
 ---
 
 ## Projetos
 
-### 📝 To-Do List em Desenvolvimento
-
-Aplicação para praticar fundamentos de desenvolvimento web.
-
+### [Lista de tarefas](COLE-AQUI-O-LINK-DO-REPOSITORIO)
+Meu primeiro projeto de lista de tarefas, feito para praticar os fundamentos de desenvolvimento web.
 `HTML` `CSS` `JavaScript`
+
+### [AprendendoC](https://github.com/bruno-salazar-dev/AprendendoC)
+Exercícios e estudos da linguagem C.
+`C`
+
+**Próximos projetos (planejados):** lista de tarefas aprimorada, com edição de tarefas e persistência de dados, e um sistema de cadastro em Python com banco de dados.
 
 ---
 
-## GitHub Stats
+## Formação
 
-<div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=bruno-salazar-dev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" /> 
-  
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruno-salazar-dev&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</div>
+**Tecnólogo em Análise e Desenvolvimento de Sistemas**
+Universidade Cruzeiro do Sul · 2026 – 2027 (previsão de conclusão: dezembro de 2027)
 
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bruno-salazar-dev&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</div>
+## Cursos
+
+- Curso de Fundamentos do Microsoft Azure (AZ-900) · SENAI · 2023
+- Bootcamp Santander Cibersegurança do Zero à Prática · DIO · em andamento
+
+---
+
+## Experiência
+
+**Jovem Aprendiz, Auxiliar de RH · Bauducco**
+05/2025 – 12/2026
+
+Atuação na área de Recursos Humanos, com foco em Treinamento e Desenvolvimento: controle e acompanhamento de treinamentos, organização de informações e documentos, apresentações e comunicação com diferentes equipes.
 
 ---
 
 ## Idiomas
 
-🇧🇷 Português · Nativo
-🇺🇸 Inglês · A2
+Português: nativo · Inglês: básico (A2)
 
 ---
 
-## Conecte-se comigo
+## Contato
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/bruno-salazar-pardo">
-<img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="mailto:brunosalazarse@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
-</div>
+- LinkedIn: [linkedin.com/in/bruno-salazar-pardo](https://www.linkedin.com/in/bruno-salazar-pardo)
+- E-mail: brunosalazarse@gmail.com
